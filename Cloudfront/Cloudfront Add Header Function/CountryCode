@@ -1,0 +1,13 @@
+function handler(event) {
+	 // NOTE: This example function is for a viewer request event trigger. 
+	 // Choose viewer request for event trigger when you associate this function with a distribution. 
+	 var req = event.request; 
+	 var res = event.response; 
+	 
+	 // read country from cloudfront header 
+	 var h = req.headers["cloudfront-viewer-country"]; 
+	 var country = (h && h.value) ? h.value : "XX"; 
+	 
+	 // add response header res.headers["x-viewer-country"] = { value: country }; 
+	 return res; 
+	 }
