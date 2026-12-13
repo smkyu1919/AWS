@@ -1,0 +1,1 @@
+(Python 3.13) 특정 계정의 Trusted_advisor Base로 인프라 진단을 통한 엑셀파일 출력

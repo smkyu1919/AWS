@@ -1,0 +1,1 @@
+(Python 3.13) AWS ASG를 통한 자동 EC2 생성/삭제 시, 자원 경보(Cloudwatch Alarm)을 자동으로 삭제하도록 구현. Lambda 반영용
